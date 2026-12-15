@@ -216,6 +216,21 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 /* Keep research links compact, independent of icon sizing. */
 #research .research-preprint{display:inline-flex;align-items:center;width:auto;max-width:100%;vertical-align:middle}
 #research .research-preprint svg{display:inline-block;width:13px;height:13px;max-width:13px;max-height:13px;flex:none}
+
+/* Research: compact, aligned scholarly bibliography. */
+#research .research-heading{margin-bottom:20px}
+#research .research-entry{grid-template-columns:154px minmax(0,1fr);gap:27px;padding:21px 0 23px}
+#research .research-entry:last-child{padding-bottom:2px}
+#research .research-rail{padding-top:2px;gap:6px}
+#research .research-rail strong:before{margin-bottom:9px}
+#research .research-body h3{line-height:1.42;margin-bottom:7px}
+#research .research-summary{margin-top:9px;line-height:1.7}
+#research .research-actions{margin-top:8px}
+#research .research-preprint{display:inline-flex;align-items:center;width:auto;max-width:100%}
+#research .research-preprint svg{width:13px;height:13px;max-width:13px;max-height:13px;flex:none}
+@media(max-width:720px){#research .research-entry{grid-template-columns:112px minmax(0,1fr);gap:18px;padding:19px 0}}
+@media(max-width:490px){#research .research-heading{margin-bottom:16px}#research .research-entry{grid-template-columns:1fr;gap:11px;padding:18px 0 20px}#research .research-rail{padding-top:0}#research .research-body h3{font-size:17px}}
+@media print{#research .research-entry{padding:10px 0}}
 </style>
 <script>try{const t=localStorage.getItem('br-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){}</script>
 </head>
@@ -230,7 +245,6 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 </section>
 <section class="section" id="research">
 <div class="heading research-heading"><h2>Research</h2><span class="note">Preprints &amp; manuscripts</span></div>
-<p class="research-intro">My master's research focuses on the computational cost of multi-scale deformable cross-attention in vision models. I investigate two approaches to reducing redundant value projection: changing the execution order and exploiting the sparsity of the sampling operation.</p>
 
 <article class="research-entry" aria-labelledby="research-title-0">
 <div class="research-rail"><strong>Project-Last</strong><span class="research-date">2026</span></div>
