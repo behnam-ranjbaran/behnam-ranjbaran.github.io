@@ -541,6 +541,15 @@ footer{font-size:13px}
 @media(max-width:490px){#contact .email-row .copy-email{flex-basis:36px;width:36px;height:36px;min-height:36px;margin-bottom:-7px}}
 @media print{#contact .email-row .copy-email,#contact .copy-status{display:none!important}}
 
+
+/* Make the entire email row clickable, retaining a separate copy control. */
+#contact .email-row{position:relative;cursor:pointer}
+#contact .email-row .contact-profile.email::after{content:'';position:absolute;inset:0;z-index:1}
+#contact .email-row:hover{background:var(--wash)}
+#contact .email-row .contact-profile.email:focus-visible{outline:none}
+#contact .email-row .contact-profile.email:focus-visible::after{outline:2px solid var(--link);outline-offset:-2px;border-radius:3px}
+#contact .email-row .copy-email{position:relative;z-index:2;cursor:pointer}
+
 </style>
 <script>try{const t=localStorage.getItem('br-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){}</script>
 </head>
