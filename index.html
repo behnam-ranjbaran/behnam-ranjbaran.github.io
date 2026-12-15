@@ -363,6 +363,112 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 #teaching .teaching-copy{padding-top:0}
 @media(max-width:490px){#teaching .teaching-item{grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:start}#teaching .teaching-symbol{width:38px;height:38px}}
 
+
+/* Site-wide editorial alignment. Keep the existing academic design and content. */
+:root{--section-space:34px;--heading-space:20px;--entry-space:16px;--icon-box:42px}
+.page{width:100%;max-width:1056px}
+.top{min-height:72px;padding:17px 0;gap:22px}
+.top .wordmark{font-size:19px;letter-spacing:-.035em;flex-shrink:0}
+.nav{gap:24px;min-width:0}
+.nav a{padding:7px 0;white-space:nowrap;line-height:1.55}
+.theme{flex:0 0 32px;width:32px;height:32px}
+.intro{padding:42px 0 38px;gap:38px;align-items:start}
+.photo,.fallback{border-radius:4px}
+.affiliation{margin-top:13px}
+h1{line-height:1.12;letter-spacing:-.04em}
+.subtitle{margin-bottom:17px}
+.bio{line-height:1.75}
+.profile-links{margin-top:18px;gap:8px}
+.profile-links .social-link,.profile-links .social-link+.social-link{min-height:40px;padding:8px 12px;border-radius:4px}
+.profile-links .social-link>svg:first-child{width:16px;height:16px;flex:none}
+main>.section{padding:var(--section-space) 0}
+main>.section .heading{margin-bottom:var(--heading-space);align-items:baseline}
+main>.section .heading h2{font:normal 29px/1.2 var(--serif);letter-spacing:-.032em}
+#research .research-entry{padding:20px 0 21px}
+#research .research-entry:last-child{padding-bottom:0}
+#research .research-body h3{line-height:1.4;margin-bottom:8px}
+#research .research-venue{display:flex;align-items:baseline;gap:2px 8px}
+#research .research-summary,#projects .project .summary{font-size:14px;line-height:1.7;max-width:830px}
+#research .research-actions,#projects .project .links{margin-top:10px}
+#projects .project-list .project{padding:var(--entry-space) 0}
+#projects .project-title-line{margin-bottom:7px}
+#projects .project-title-line h3{line-height:1.4}
+#projects .project-subtitle{color:var(--muted)}
+#projects .project-footer{padding-top:12px}
+#interests .interest-grid,#education .academic-split{column-gap:40px}
+#interests .interest-item{grid-template-columns:var(--icon-box) minmax(0,1fr);gap:13px;align-items:center;padding:var(--entry-space) 0}
+#interests .interest-symbol,#teaching .teaching-symbol{width:var(--icon-box);height:var(--icon-box);border-radius:6px}
+#interests .interest-symbol svg,#teaching .teaching-symbol svg{width:23px;height:23px;max-width:23px;max-height:23px;flex:none}
+#interests .interest-copy,#teaching .teaching-copy{padding-top:0}
+#interests .interest-copy h3,#education .degree-copy h3,#teaching .teaching-copy h3{font:600 15px/1.45 var(--sans);letter-spacing:-.014em;margin-bottom:4px}
+#interests .interest-copy p,#education .degree-copy p,#teaching .teaching-copy p{font-size:13px;line-height:1.6}
+#education .academic-split{grid-template-columns:repeat(2,minmax(0,1fr))}
+#education .degree-item{grid-template-columns:48px minmax(0,1fr);gap:13px;padding:var(--entry-space) 0;align-items:center}
+#education .university-logo{width:48px;height:48px;border-radius:5px}
+#education .university-logo img{width:40px;height:40px}
+#education .skill-item{padding:10px 0;grid-template-columns:126px minmax(0,1fr);gap:10px}
+#education .skill-item dt{align-items:flex-start}
+#education .skill-item dd{padding-left:0;overflow-wrap:break-word}
+#education .degree-item:last-child,#education .skill-item:last-child{padding-bottom:0}
+#teaching .teaching-item{grid-template-columns:var(--icon-box) minmax(0,1fr);gap:13px;padding:var(--entry-space) 0}
+#teaching .teaching-item:last-child{padding-bottom:0}
+#teaching .teaching-date{white-space:normal;text-align:right}
+#cv .cv-main{padding:20px;gap:18px;grid-template-columns:62px minmax(0,1fr) auto}
+#cv .cv-document-icon{border-radius:5px}
+#cv .cv-description{max-width:100%}
+#cv .cv-buttons a{min-height:40px;border-radius:4px}
+#contact .contact-profiles{max-width:100%;margin-top:18px}
+#contact .contact-profile{padding:12px 4px;gap:13px}
+#contact .contact-account span{font-size:13px}
+#contact .contact-detail{font-size:12px}
+footer{padding:20px 0 30px}
+@media(min-width:541px){#interests .interest-item:nth-last-child(-n+2){padding-bottom:0}}
+@media(max-width:850px){
+  .top{flex-wrap:wrap;min-height:0;gap:10px 18px;padding:14px 0}
+  .top .theme{margin-left:auto}
+  .top .nav{order:3;flex:1 0 100%;margin:0;gap:5px 20px;flex-wrap:wrap}
+  #interests .interest-grid,#education .academic-split{column-gap:26px}
+  #education .skill-item{grid-template-columns:1fr;gap:4px}
+  #education .skill-item dd{padding-left:28px}
+}
+@media(max-width:720px){
+  :root{--section-space:27px;--heading-space:17px;--entry-space:14px}
+  .intro{padding:30px 0;gap:24px}
+  .top .wordmark{font-size:18px}
+  #projects .project-title-line h3{display:block}
+  #projects .project-subtitle{display:block;border:0;padding:0;margin-top:3px}
+  #interests .interest-grid{column-gap:22px}
+}
+@media(max-width:600px){
+  #education .academic-split{grid-template-columns:1fr;row-gap:29px}
+  #education .skill-item{grid-template-columns:126px minmax(0,1fr);gap:10px}
+  #education .skill-item dd{padding-left:0}
+}
+@media(max-width:560px){
+  #cv .cv-main{grid-template-columns:48px minmax(0,1fr);padding:16px;gap:13px}
+  #cv .cv-buttons{min-width:0;width:100%;grid-column:1/-1}
+  #cv .cv-buttons a{min-width:0;flex:1;padding:8px 6px;font-size:12px}
+  #cv .cv-document-icon{width:48px;height:61px}
+  #contact .contact-detail{display:none}
+  #contact .contact-profile{grid-template-columns:26px minmax(0,1fr) 16px;gap:10px}
+  #contact .email-row .contact-profile{grid-template-columns:26px minmax(0,1fr)}
+}
+@media(max-width:540px){#interests .interest-grid{grid-template-columns:1fr}#interests .interest-item:last-child{padding-bottom:0}}
+@media(max-width:490px){
+  :root{--section-space:26px;--heading-space:16px;--entry-space:13px;--icon-box:38px}
+  main>.section .heading h2{font-size:26px}
+  .intro{padding:28px 0}
+  .top .nav{gap:4px 14px}
+  .profile-links .social-link,.profile-links .social-link+.social-link{padding:8px 10px;min-height:42px}
+  #teaching .teaching-item{align-items:start}
+  #teaching .teaching-date{text-align:left}
+  #research .research-entry{padding:17px 0 19px}
+  #research .research-entry:last-child{padding-bottom:0}
+  #contact .contact-account span{font-size:12px}
+}
+@media(max-width:360px){#education .skill-item{grid-template-columns:1fr;gap:4px}#education .skill-item dd{padding-left:28px}.profile-links .social-link,.profile-links .social-link+.social-link{padding-inline:8px}}
+@media print{main>.section{padding:15px 0}main>.section .heading{margin-bottom:10px}main>.section .heading h2{font-size:22px}#cv .cv-main{padding:0;grid-template-columns:48px 1fr}.top{display:none}}
+
 </style>
 <script>try{const t=localStorage.getItem('br-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){}</script>
 </head>
