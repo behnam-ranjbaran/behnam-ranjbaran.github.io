@@ -251,6 +251,13 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 @media(max-width:490px){#research .research-entry{grid-template-columns:1fr;gap:6px;padding:17px 0 20px}#research .research-rail{padding:0}#research .research-date{font-size:11px}#research .research-body h3{font-size:17px}#research .research-venue{column-gap:7px}#research .research-venue em{font-size:14px}}
 @media print{#research .research-entry{padding:10px 0}}
 
+
+/* Refined header wordmark. */
+.top .wordmark{font-family:var(--sans);font-size:19px;font-weight:600;line-height:1.35;letter-spacing:-.035em;color:var(--nav);text-decoration:none}
+.top .wordmark:hover{color:var(--link);text-decoration:none}
+@media(max-width:720px){.top .wordmark{font-size:18px}}
+@media(max-width:350px){.top .wordmark{font-size:17px}}
+
 </style>
 <script>try{const t=localStorage.getItem('br-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){}</script>
 </head>
