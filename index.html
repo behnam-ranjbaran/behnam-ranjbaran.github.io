@@ -101,7 +101,7 @@ html[data-theme=dark] .linkedin>svg:first-child,html[data-theme=dark] .linkedin 
 @media(max-width:490px){.profile-links{margin-top:17px;gap:8px}.profile-links .social-link{min-height:40px}.contact-profile{grid-template-columns:26px minmax(0,1fr) 16px;gap:11px;padding:13px 3px}.contact-detail{display:none}}
 @media(prefers-reduced-motion:reduce){.social-link,.contact-profile{transition:none}}
 
-.email>svg:first-child,.email .contact-icon{color:var(--link)}
+.profile-links .email>svg:first-child{color:var(--fg)}.email .contact-icon{color:var(--link)}
 
 /* Final small-scale refinements to the existing academic theme. */
 html{scroll-padding-top:20px}
@@ -110,7 +110,7 @@ html{scroll-padding-top:20px}
 .subtitle{line-height:1.55}
 .profile-links{gap:9px}
 .profile-links .social-link,.profile-links .social-link+.social-link{margin-left:0;padding:8px 12px;border:1px solid var(--line);min-height:39px}
-.profile-links .email{color:var(--link);background:var(--wash);border-color:var(--line)}
+.profile-links .email{color:var(--fg);border-color:var(--line)}
 .profile-links .social-link:hover{border-color:var(--link)}
 .paper h3,.project h3{text-wrap:pretty}
 .paper-side{padding-top:4px}
