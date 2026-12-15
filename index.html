@@ -258,6 +258,23 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 @media(max-width:720px){.top .wordmark{font-size:18px}}
 @media(max-width:350px){.top .wordmark{font-size:17px}}
 
+
+/* Open-source project: compact, scholarly presentation. */
+#projects .heading{margin-bottom:20px}
+#projects .project{display:block;padding:3px 0 3px 19px;margin-left:0;border-left:2px solid var(--accent)}
+#projects .project-body{min-width:0;max-width:860px}
+#projects .project-title-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 15px;margin-bottom:8px}
+#projects .project-title-line h3{margin:0;color:var(--nav);font-weight:600;line-height:1.45}
+#projects .project-name{font:600 19px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:-.04em}
+#projects .project-subtitle{font:normal 17px/1.45 var(--serif);color:var(--nav);padding-left:15px;border-left:1px solid var(--line)}
+#projects .project .meta{font-size:12px;line-height:1.65;color:var(--muted)}
+#projects .project .summary{font-size:14px;line-height:1.75;margin-top:10px;max-width:820px}
+#projects .project .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:13px}
+#projects .project .links a{font-size:13px;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:2px}
+#projects .project .links a:hover{border-bottom-color:var(--link);text-decoration:none}
+@media(max-width:490px){#projects .heading{margin-bottom:16px}#projects .project{padding-left:12px}#projects .project-title-line{display:block;margin-bottom:7px}#projects .project-name{font-size:18px}#projects .project-subtitle{display:block;padding:0;border:0;margin-top:3px;font-size:16px}}
+@media print{#projects .project{padding-left:12px}}
+
 </style>
 <script>try{const t=localStorage.getItem('br-theme');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}catch(e){}</script>
 </head>
@@ -294,7 +311,7 @@ html[data-theme=dark] .cv-buttons .cv-open:hover{background:#a7cafa;border-color
 
 </div></article>
 </section>
-<section class="section" id="projects"><div class="heading"><h2>Open-source projects</h2></div><article class="project"><div class="project-label">rtdetr.cpp</div><div><h3>RT-DETRv2 inference in C++</h3><p class="meta">C++ · GGML · Winograd · OpenBLAS</p><p class="summary">CPU inference for RT-DETRv2, including FP32 checkpoint conversion to GGUF, a custom Winograd convolution implementation and optional OpenBLAS acceleration.</p><div class="links"><a href="https://github.com/behnam-ranjbaran/rtdetr.cpp">GitHub repository</a><a href="https://github.com/behnam-ranjbaran/rtdetr.cpp/blob/main/README.md">Documentation</a></div></div></article></section>
+<section class="section" id="projects"><div class="heading"><h2>Open-source projects</h2></div><article class="project"><div class="project-body"><div class="project-title-line"><h3><span class="project-name">rtdetr.cpp</span></h3><span class="project-subtitle">RT-DETRv2 inference in C++</span></div><p class="meta">C++ · GGML · Winograd · OpenBLAS</p><p class="summary">CPU inference for RT-DETRv2, including FP32 checkpoint conversion to GGUF, a custom Winograd convolution implementation and optional OpenBLAS acceleration.</p><div class="links"><a href="https://github.com/behnam-ranjbaran/rtdetr.cpp">GitHub repository</a><a href="https://github.com/behnam-ranjbaran/rtdetr.cpp/blob/main/README.md">Documentation</a></div></div></article></section>
 <section class="section" id="interests"><div class="heading"><h2>Research interests</h2></div><div class="interest-line"><div><strong>Computer vision</strong><span>Real-time object detection and vision transformers</span></div><div><strong>Efficient deep learning</strong><span>Operator optimization and quantization</span></div><div><strong>GPU computing</strong><span>CUDA kernels, memory access and profiling</span></div><div><strong>Edge AI</strong><span>Resource-efficient inference and deployment</span></div></div></section>
 <section class="section" id="education"><div class="split"><div><div class="heading"><h2>Education</h2></div><div class="entry"><h3>Amirkabir University of Technology</h3><p>M.Sc. in Digital Electronics, Tehran, Iran</p></div><div class="entry"><h3>Bu-Ali Sina University</h3><p>B.Sc. in Electrical Engineering, Hamedan, Iran</p></div></div><div id="skills"><div class="heading"><h2>Technical skills</h2></div><dl class="skills"><dt>Languages</dt><dd>C, C++, Python, CUDA</dd><dt>Deep learning</dt><dd>PyTorch, TensorFlow, OpenCV, scikit-learn</dd><dt>Acceleration</dt><dd>Triton, GGML, OpenBLAS, GPU profiling</dd><dt>Tools</dt><dd>Linux, Git, CMake, MATLAB</dd></dl></div></div></section>
 <section class="section" id="teaching"><div class="heading"><h2>Teaching</h2></div><ul class="teaching"><li>Teaching Assistant, Advanced Programming (Amirkabir University of Technology)</li><li>Head Teaching Assistant, Basic Programming (Amirkabir University of Technology)</li><li>Head Teaching Assistant, C Programming</li></ul></section>
